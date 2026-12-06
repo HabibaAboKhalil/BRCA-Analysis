@@ -13,7 +13,7 @@ Clinical records combined with protein expression levels for patients diagnosed 
 - **Treatment and follow-up**: `Surgery_type`, `Date_of_Surgery`, `Date_of_Last_Visit`, `Year_of_Surgery`
 - **Outcome**: `Patient_Status` (Alive / Dead)
 
-The dataset description and the full write-up of the findings are in [`Breast Cancer Project/README .md`](Breast%20Cancer%20Project/README%20.md).
+The dataset description and the full write-up of the findings are in the original write-up at the top of this repository: [`README .md`](README%20.md).
 
 ## Repository layout
 
